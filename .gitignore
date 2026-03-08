@@ -1,0 +1,10 @@
+.venv_local/
+.venv/
+.deps/
+Microsoft/
+pip/
+__pycache__/
+*.pyc
+.env
+server.log
+.DS_Store
